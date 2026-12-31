@@ -1,32 +1,84 @@
 #EXTM3U
-# German IPTV – offizielle, frei angebotene Livestreams
-# Hinweis: Stream-Verfügbarkeit und regionale Rechte können sich ändern.
-# Kinder & Familie: KiKA ist hier als kostenloser linearer Kindersender enthalten.
-# ZDFtivi bietet Kinderprogramme auf Abruf, aber keinen eigenen linearen TV-Kanal.
-# Private Sender wie Disney Channel, Super RTL/TOGGO, RTL und ProSieben
-# werden hier nicht mit inoffiziellen oder nicht autorisierten Stream-URLs eingetragen.
+# German IPTV – frei angebotene deutsche Livestreams
+# Sender und Streams stammen aus öffentlich dokumentierten Free-TV-Quellen.
+# Verfügbarkeit kann sich ändern; nicht jeder Stream ist in jedem Player garantiert.
+# Private Sender wie RTL, ProSieben, Disney Channel und Super RTL sind nicht als
+# offene offizielle M3U-Streams verfügbar und werden nicht durch inoffizielle Links ersetzt.
 
+# Öffentlich-rechtliche Hauptsender
 #EXTINF:-1 tvg-id="DasErste.de" group-title="Öffentlich-rechtlich",Das Erste
 https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
 #EXTINF:-1 tvg-id="ZDF.de" group-title="Öffentlich-rechtlich",ZDF
 https://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8
 #EXTINF:-1 tvg-id="3sat.de" group-title="Öffentlich-rechtlich",3sat
 https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8
-#EXTINF:-1 tvg-id="ARTE.de" group-title="Kultur",ARTE
+#EXTINF:-1 tvg-id="ARTEDeutsch.de" group-title="Kultur",ARTE
 https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8
-#EXTINF:-1 tvg-id="KiKA.de" group-title="Kinder & Familie",KiKA
-https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
-#EXTINF:-1 tvg-id="Phoenix.de" group-title="Nachrichten",phoenix
-https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8
-#EXTINF:-1 tvg-id="DW.de" group-title="Nachrichten",Deutsche Welle
-https://dwstream72-lh.akamaihd.net/i/dwstream72_live@123556/master.m3u8
 #EXTINF:-1 tvg-id="ARDalpha.de" group-title="Wissen",ARD-alpha
 https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
-#EXTINF:-1 tvg-id="WDR.de" group-title="Regionale Sender",WDR
-https://mcdn.wdr.de/wdr/wdrfs/de/master.m3u8
-#EXTINF:-1 tvg-id="NDR.de" group-title="Regionale Sender",NDR
-https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
-#EXTINF:-1 tvg-id="BR.de" group-title="Regionale Sender",BR Fernsehen
+#EXTINF:-1 tvg-id="One.de" group-title="Unterhaltung",ONE
+https://mcdn-one.ard.de/ardone/hls/master.m3u8
+#EXTINF:-1 tvg-id="ZDFneo.de" group-title="Unterhaltung",ZDFneo
+https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8
+#EXTINF:-1 tvg-id="ZDFinfo.de" group-title="Dokumentation",ZDFinfo
+https://zdf-hls-17.akamaized.net/hls/live/2016500/de/veryhigh/master.m3u8
+#EXTINF:-1 tvg-id="Phoenix.de" group-title="Nachrichten",phoenix
+https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8
+#EXTINF:-1 tvg-id="tagesschau24.de" group-title="Nachrichten",tagesschau24
+https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
+#EXTINF:-1 tvg-id="KiKA.de" group-title="Kinder & Familie",KiKA
+https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
+
+# Nachrichten und internationale Informationen
+#EXTINF:-1 tvg-id="Welt.de" group-title="Nachrichten",WELT
+https://w-live2weltcms.akamaized.net/hls/live/2041019/Welt-LivePGM/index.m3u8
+#EXTINF:-1 tvg-id="DW.de" group-title="Nachrichten",Deutsche Welle
+https://dwstream72-lh.akamaihd.net/i/dwstream72_live@123556/master.m3u8
+
+# Musik und Unterhaltung
+#EXTINF:-1 tvg-id="DeluxeMusic.de" group-title="Musik",DELUXE MUSIC
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
+#EXTINF:-1 tvg-id="DeluxeMusicDanceByKontor.de" group-title="Musik",DELUXE MUSIC DANCE
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
+#EXTINF:-1 tvg-id="DeLuxeMusicRap.de" group-title="Musik",DELUXE MUSIC RAP
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
+#EXTINF:-1 tvg-id="SchlagerDeluxe.de" group-title="Musik",SCHLAGER DELUXE
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/26658/26658_264_live.m3u8
+
+# Regionale öffentlich-rechtliche Sender
+#EXTINF:-1 tvg-id="BRFernsehenNord.de" group-title="Regionale Sender",BR Fernsehen Nord
 https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
-#EXTINF:-1 tvg-id="SWR.de" group-title="Regionale Sender",SWR
-https://swrbwhls-i.akamaihd.net/hls/live/667638/swrbwd/master.m3u8
+#EXTINF:-1 tvg-id="BRFernsehenSued.de" group-title="Regionale Sender",BR Fernsehen Süd
+https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="HRFernsehen.de" group-title="Regionale Sender",hr-fernsehen
+https://hrhlsde.akamaized.net/hls/live/2024526/hrhlsde/master.m3u8
+#EXTINF:-1 tvg-id="MDRFernsehenSachsen.de" group-title="Regionale Sender",MDR Sachsen
+https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/master.m3u8
+#EXTINF:-1 tvg-id="MDRFernsehenSachsenAnhalt.de" group-title="Regionale Sender",MDR Sachsen-Anhalt
+https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/master.m3u8
+#EXTINF:-1 tvg-id="MDRFernsehenThueringen.de" group-title="Regionale Sender",MDR Thüringen
+https://mdrtvthhls.akamaized.net/hls/live/2016880/mdrtvth/master.m3u8
+#EXTINF:-1 tvg-id="NDRFernsehenHamburg.de" group-title="Regionale Sender",NDR Hamburg
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8
+#EXTINF:-1 tvg-id="NDRFernsehenMecklenburgVorpommern.de" group-title="Regionale Sender",NDR Mecklenburg-Vorpommern
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8
+#EXTINF:-1 tvg-id="NDRFernsehenNiedersachsen.de" group-title="Regionale Sender",NDR Niedersachsen
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
+#EXTINF:-1 tvg-id="NDRFernsehenSchleswigHolstein.de" group-title="Regionale Sender",NDR Schleswig-Holstein
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8
+#EXTINF:-1 tvg-id="RadioBremenFernsehen.de" group-title="Regionale Sender",Radio Bremen
+https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8
+#EXTINF:-1 tvg-id="RBBBerlin.de" group-title="Regionale Sender",rbb Berlin
+https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/master.m3u8
+#EXTINF:-1 tvg-id="RBBBrandenburg.de" group-title="Regionale Sender",rbb Brandenburg
+https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/master.m3u8
+#EXTINF:-1 tvg-id="SRFernsehen.de" group-title="Regionale Sender",SR Fernsehen
+https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
+#EXTINF:-1 tvg-id="SWRFernsehenBadenWuerttemberg.de" group-title="Regionale Sender",SWR Baden-Württemberg
+https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8
+#EXTINF:-1 tvg-id="SWRFernsehenRheinlandPfalz.de" group-title="Regionale Sender",SWR Rheinland-Pfalz
+https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8
+#EXTINF:-1 tvg-id="WDR.de" group-title="Regionale Sender",WDR
+https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/index.m3u8
+#EXTINF:-1 tvg-id="NDRFernsehenInternational.de" group-title="Regionale Sender",NDR International
+https://ndrint.akamaized.net/hls/live/2020766/ndr_int/index.m3u8

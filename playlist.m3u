@@ -28,6 +28,10 @@ https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8
 https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
 #EXTINF:-1 tvg-id="KiKA.de" tvg-name="KiKA" group-title="Kinder",KiKA
 https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
+#EXTINF:-1 tvg-id="NickelodeonClassics.de@DACH" group-title="Kinder",Nickelodeon Classics (Pluto TV)
+https://jmp2.uk/plu-67f3eb800a1beb98767ca748.m3u8
+#EXTINF:-1 tvg-id="NickJrClub.de@DACH" group-title="Kinder",Nick Jr. Club (Pluto TV)
+https://jmp2.uk/plu-67f3eb1c443f0671bc03ece8.m3u8
 
 # Nachrichten und internationale Informationen
 #EXTINF:-1 tvg-id="Welt.de" group-title="Nachrichten",WELT

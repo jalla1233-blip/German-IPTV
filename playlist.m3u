@@ -1,6 +1,8 @@
 #EXTM3U
 # German IPTV – offizielle, frei angebotene Livestreams
 # Hinweis: Stream-Verfügbarkeit und regionale Rechte können sich ändern.
+# Kinder & Familie: KiKA ist hier als kostenloser linearer Kindersender enthalten.
+# ZDFtivi bietet Kinderprogramme auf Abruf, aber keinen eigenen linearen TV-Kanal.
 # Private Sender wie Disney Channel, Super RTL/TOGGO, RTL und ProSieben
 # werden hier nicht mit inoffiziellen oder nicht autorisierten Stream-URLs eingetragen.
 
@@ -12,7 +14,7 @@ https://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8
 https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8
 #EXTINF:-1 tvg-id="ARTE.de" group-title="Kultur",ARTE
 https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8
-#EXTINF:-1 tvg-id="KiKA.de" group-title="Kinder",KiKA
+#EXTINF:-1 tvg-id="KiKA.de" group-title="Kinder & Familie",KiKA
 https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
 #EXTINF:-1 tvg-id="Phoenix.de" group-title="Nachrichten",phoenix
 https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8

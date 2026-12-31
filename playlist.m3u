@@ -239,8 +239,6 @@ https://qvcde-live.akamaized.net/hls/live/2097104/qvc/master.m3u8
 https://qvcde-live.akamaized.net/hls/live/2097104/qps/master.m3u8
 #EXTINF:-1 tvg-id="QVCStyle.de@SD" group-title="Shopping",QVC Style
 https://qvcde-live.akamaized.net/hls/live/2097104/qby/master.m3u8
-#EXTINF:-1 tvg-id="RiC.de" tvg-name="RiC" group-title="Kinder",RiC
-https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u
 #EXTINF:-1 tvg-id="SonnenklarTV.de@SD" group-title="Reisen",sonnenklar.TV
 https://euvia.cdn.ses-ps.com/HLS-Live/index.m3u8
 #EXTINF:-1 tvg-id="VolksmusikTV.de@SD" group-title="Musik",Volksmusik TV

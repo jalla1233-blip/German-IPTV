@@ -5,6 +5,9 @@
 # Private Sender wie RTL, ProSieben, Disney Channel und Super RTL sind nicht als
 # offene offizielle M3U-Streams verfügbar und werden nicht durch inoffizielle Links ersetzt.
 
+#EXTINF:-1 tvg-id="iCarly.de" group-title="Kinder",iCarly (Pluto TV DACH)
+https://jmp2.uk/plu-5e8b580a233dc90007f0cb9d.m3u8
+
 # Öffentlich-rechtliche Hauptsender
 #EXTINF:-1 tvg-id="DasErste.de" group-title="Öffentlich-rechtlich",Das Erste
 https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
